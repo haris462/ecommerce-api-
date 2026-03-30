@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand">
+          Shop <small>eCommerce</small>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="cart.html">Cart</a>
+          <a href="orders.html">Orders</a>
+          <a href="admin.html">Admin</a>
+          <span id="nav-user" class="nav-user"></span>
+          <span id="nav-auth-links" style="display: flex; gap: 10px">
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+          </span>
+          <span id="nav-authed-links" style="display: none"></span>
+          <a id="nav-logout" href="#" style="display: none">Logout</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container product-view">
+      <h1 class="page-title">Product</h1>
+      <div id="status" class="status" role="status"></div>
+
+      <section class="product-detail" aria-live="polite">
+        <h2 id="product-name">Loading...</h2>
+        <p id="product-description"></p>
+        <div class="price-line">
+          Price: <span id="product-price">$0.00</span>
+        </div>
+
+        <div style="margin-top: 16px; display: flex; gap: 12px; flex-wrap: wrap">
+          <a class="btn btn-secondary" href="index.html">Back</a>
+          <button class="btn btn-primary" id="add-to-cart" type="button">Add to Cart</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./js/nav.js"></script>
+    <script type="module" src="./js/product.js"></script>
+  </body>
+</html>
+

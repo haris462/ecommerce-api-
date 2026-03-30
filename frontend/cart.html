@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand">
+          Shop <small>eCommerce</small>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="cart.html">Cart</a>
+          <a href="orders.html">Orders</a>
+          <a href="admin.html">Admin</a>
+          <span id="nav-user" class="nav-user"></span>
+          <span id="nav-auth-links" style="display: flex; gap: 10px">
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+          </span>
+          <span id="nav-authed-links" style="display: none"></span>
+          <a id="nav-logout" href="#" style="display: none">Logout</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1 class="page-title">Your Cart</h1>
+      <div id="status" class="status" role="status"></div>
+
+      <div class="cart-layout">
+        <section id="cart-items" aria-live="polite"></section>
+
+        <aside class="cart-summary">
+          <div class="summary-card">
+            <div class="summary-title">Total</div>
+            <div class="summary-total" id="cart-total">$0.00</div>
+            <div style="margin-top: 12px; color: rgba(255, 255, 255, 0.65); line-height: 1.5">
+              Cart is stored in your browser (localStorage). Connect checkout/order flow via the backend endpoints if needed.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script type="module" src="./js/nav.js"></script>
+    <script type="module" src="./js/cart.js"></script>
+  </body>
+</html>
+

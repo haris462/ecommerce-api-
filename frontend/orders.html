@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand">Shop <small>eCommerce</small></div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="cart.html">Cart</a>
+          <a href="orders.html">Orders</a>
+          <a href="admin.html">Admin</a>
+          <span id="nav-user" class="nav-user"></span>
+          <span id="nav-auth-links" style="display: flex; gap: 10px">
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+          </span>
+          <span id="nav-authed-links" style="display: none"></span>
+          <a id="nav-logout" href="#" style="display: none">Logout</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1 class="page-title">Orders</h1>
+      <div id="status" class="status" role="status"></div>
+
+      <div class="orders-actions">
+        <button id="place-order" class="btn btn-primary" type="button">Place Order (from backend cart)</button>
+      </div>
+
+      <section id="orders-list" class="stack" aria-live="polite"></section>
+    </main>
+
+    <script type="module" src="./js/nav.js"></script>
+    <script type="module" src="./js/orders.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand">Shop <small>eCommerce</small></div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="cart.html">Cart</a>
+          <a href="orders.html">Orders</a>
+          <a href="admin.html">Admin</a>
+          <span id="nav-user" class="nav-user"></span>
+          <span id="nav-auth-links" style="display: flex; gap: 10px">
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+          </span>
+          <span id="nav-authed-links" style="display: none"></span>
+          <a id="nav-logout" href="#" style="display: none">Logout</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container auth-view">
+      <h1 class="page-title">Create account</h1>
+      <div id="status" class="status" role="status"></div>
+
+      <form id="register-form" class="form-card">
+        <label class="field">
+          <span>Email</span>
+          <input id="email" type="email" autocomplete="email" required />
+        </label>
+
+        <label class="field">
+          <span>Username</span>
+          <input id="username" type="text" autocomplete="username" required />
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input id="password" type="password" autocomplete="new-password" required minlength="6" />
+        </label>
+
+        <button class="btn btn-primary" type="submit">Register</button>
+        <p class="muted">
+          Already have an account? <a class="link" href="login.html">Login</a>.
+        </p>
+      </form>
+    </main>
+
+    <script type="module" src="./js/nav.js"></script>
+    <script type="module" src="./js/register.js"></script>
+  </body>
+</html>
+
